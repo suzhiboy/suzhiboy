@@ -11,6 +11,11 @@
 
 **[在线体验 ReadmeZoom](https://suzhiboy.loc.cc/readmezoom/?example=walkthrough&lang=zh)** · 在截图上选几个想放大的细节，做成能放进 README 的演示动画。
 
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg">
+  <img width="100%" src="./assets/activity.svg" alt="GitHub 公开统计、常用语言和贪吃蛇贡献图。语言按非 Fork 公开项目的主语言统计，不含主页仓库。">
+</picture>
+
 <p align="center">
   <a href="https://suzhiboy.loc.cc/">个人网站</a> &nbsp; · &nbsp;
   <a href="https://x.com/suzhiboy9">X / @suzhiboy9</a> &nbsp; · &nbsp;

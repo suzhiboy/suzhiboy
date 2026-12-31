@@ -1,0 +1,37 @@
+name: Update profile activity
+
+on:
+  schedule:
+    - cron: '23 16 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/activity.py'
+      - '.github/workflows/activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+      - name: Render the public calendar and repository statistics
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py
+      - name: Publish changed SVGs
+        run: |
+          git add -- assets/activity.svg assets/activity-mobile.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public GitHub activity"
+          git push origin HEAD:main

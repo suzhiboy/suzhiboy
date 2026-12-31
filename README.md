@@ -11,6 +11,11 @@ I write firmware for **STM32** and **ESP32** boards. In the lab, I use signal ti
 
 **[Try ReadmeZoom](https://suzhiboy.loc.cc/readmezoom/?example=walkthrough&lang=en)** · Turn screenshots into an animated README tour in your browser.
 
+<picture>
+  <source media="(max-width: 700px)" srcset="./assets/activity-mobile.svg">
+  <img width="100%" src="./assets/activity.svg" alt="GitHub activity, top languages by public project (excluding forks and this profile), and a snake eating the past year’s public contribution graph.">
+</picture>
+
 <p align="center">
   <a href="https://suzhiboy.loc.cc/">Personal site</a> &nbsp; · &nbsp;
   <a href="https://x.com/suzhiboy9">X / @suzhiboy9</a> &nbsp; · &nbsp;

@@ -1,0 +1,618 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="561" viewBox="0 0 1200 561" role="img">
+<title>281 contributions in the last year, 19 public repositories, 25 stars</title>
+<desc>Primary languages by public project, excluding forks and this profile: C 3, GDScript 2, HTML 2, TypeScript 2, Other 3. A snake eats the public contribution calendar.</desc>
+<defs>
+ <linearGradient id="night" x2="1" y2=".3"><stop stop-color="#0b152e"/><stop offset="1" stop-color="#172548"/></linearGradient>
+ <rect id="cell" x="-8.5" y="-8.5" width="17" height="17" rx="4"/>
+ <clipPath id="board"><rect x="-30" y="-20" width="1160" height="169"/></clipPath>
+</defs>
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
+@media (prefers-reduced-motion:no-preference){
+.segment{animation:move 26.3940s linear infinite}
+.snake{animation:reset 26.3940s linear infinite}
+@keyframes move{
+0.0000%{transform:translate(-147.92px,63.40px)}
+10.8434%{transform:translate(232.45px,63.40px)}
+12.0482%{transform:translate(232.45px,105.66px)}
+13.2530%{transform:translate(274.72px,105.66px)}
+15.6627%{transform:translate(274.72px,21.13px)}
+25.3012%{transform:translate(612.83px,21.13px)}
+28.3133%{transform:translate(612.83px,126.79px)}
+32.5301%{transform:translate(760.75px,126.79px)}
+33.7349%{transform:translate(760.75px,84.53px)}
+37.9518%{transform:translate(908.68px,84.53px)}
+39.1566%{transform:translate(908.68px,42.26px)}
+39.7590%{transform:translate(929.81px,42.26px)}
+40.3614%{transform:translate(929.81px,21.13px)}
+41.5663%{transform:translate(972.08px,21.13px)}
+42.1687%{transform:translate(972.08px,0.00px)}
+45.7831%{transform:translate(1098.87px,0.00px)}
+46.3855%{transform:translate(1098.87px,21.13px)}
+46.9880%{transform:translate(1077.74px,21.13px)}
+48.1928%{transform:translate(1077.74px,63.40px)}
+48.7952%{transform:translate(1056.60px,63.40px)}
+49.3976%{transform:translate(1056.60px,42.26px)}
+50.0000%{transform:translate(1035.47px,42.26px)}
+50.6024%{transform:translate(1035.47px,21.13px)}
+51.2048%{transform:translate(1014.34px,21.13px)}
+52.4096%{transform:translate(1014.34px,63.40px)}
+53.0120%{transform:translate(1035.47px,63.40px)}
+53.6145%{transform:translate(1035.47px,84.53px)}
+54.2169%{transform:translate(1014.34px,84.53px)}
+55.4217%{transform:translate(1014.34px,126.79px)}
+57.2289%{transform:translate(1077.74px,126.79px)}
+58.4337%{transform:translate(1077.74px,84.53px)}
+59.0361%{transform:translate(1098.87px,84.53px)}
+59.6386%{transform:translate(1098.87px,63.40px)}
+63.2530%{transform:translate(972.08px,63.40px)}
+65.0602%{transform:translate(972.08px,126.79px)}
+68.6747%{transform:translate(845.28px,126.79px)}
+69.2771%{transform:translate(845.28px,105.66px)}
+70.4819%{transform:translate(887.55px,105.66px)}
+73.4940%{transform:translate(887.55px,0.00px)}
+74.0964%{transform:translate(866.42px,0.00px)}
+77.7108%{transform:translate(866.42px,126.79px)}
+79.5181%{transform:translate(929.81px,126.79px)}
+83.1325%{transform:translate(929.81px,0.00px)}
+100%{transform:translate(929.81px,0.00px)}}
+@keyframes reset{0%,100%{opacity:0}
+1.8072%,78.9157%{opacity:1}
+81.3253%{opacity:0}}
+#e11_5{animation:e11_5 26.3940s linear -1.4310s infinite}
+@keyframes e11_5{0%,7.5904%{opacity:1}8.0723%,93.9759%{opacity:0}100%{opacity:1}}
+#e13_1{animation:e13_1 26.3940s linear -1.4310s infinite}
+@keyframes e13_1{0%,11.2048%{opacity:1}11.6867%,93.9759%{opacity:0}100%{opacity:1}}
+#e29_2{animation:e29_2 26.3940s linear -1.4310s infinite}
+@keyframes e29_2{0%,21.4458%{opacity:1}21.9277%,93.9759%{opacity:0}100%{opacity:1}}
+#e29_3{animation:e29_3 26.3940s linear -1.4310s infinite}
+@keyframes e29_3{0%,22.0482%{opacity:1}22.5301%,93.9759%{opacity:0}100%{opacity:1}}
+#e29_4{animation:e29_4 26.3940s linear -1.4310s infinite}
+@keyframes e29_4{0%,22.6506%{opacity:1}23.1325%,93.9759%{opacity:0}100%{opacity:1}}
+#e29_5{animation:e29_5 26.3940s linear -1.4310s infinite}
+@keyframes e29_5{0%,23.2530%{opacity:1}23.7349%,93.9759%{opacity:0}100%{opacity:1}}
+#e29_6{animation:e29_6 26.3940s linear -1.4310s infinite}
+@keyframes e29_6{0%,23.8554%{opacity:1}24.3373%,93.9759%{opacity:0}100%{opacity:1}}
+#e36_4{animation:e36_4 26.3940s linear -1.4310s infinite}
+@keyframes e36_4{0%,29.2771%{opacity:1}29.7590%,93.9759%{opacity:0}100%{opacity:1}}
+#e40_6{animation:e40_6 26.3940s linear -1.4310s infinite}
+@keyframes e40_6{0%,64.2169%{opacity:1}64.6988%,93.9759%{opacity:0}100%{opacity:1}}
+#e41_0{animation:e41_0 26.3940s linear -1.4310s infinite}
+@keyframes e41_0{0%,69.6386%{opacity:1}70.1205%,93.9759%{opacity:0}100%{opacity:1}}
+#e41_4{animation:e41_4 26.3940s linear -1.4310s infinite}
+@keyframes e41_4{0%,32.2892%{opacity:1}32.7711%,93.9759%{opacity:0}100%{opacity:1}}
+#e42_0{animation:e42_0 26.3940s linear -1.4310s infinite}
+@keyframes e42_0{0%,69.0361%{opacity:1}69.5181%,93.9759%{opacity:0}100%{opacity:1}}
+#e42_1{animation:e42_1 26.3940s linear -1.4310s infinite}
+@keyframes e42_1{0%,68.4337%{opacity:1}68.9157%,93.9759%{opacity:0}100%{opacity:1}}
+#e42_2{animation:e42_2 26.3940s linear -1.4310s infinite}
+@keyframes e42_2{0%,67.8313%{opacity:1}68.3133%,93.9759%{opacity:0}100%{opacity:1}}
+#e42_3{animation:e42_3 26.3940s linear -1.4310s infinite}
+@keyframes e42_3{0%,67.2289%{opacity:1}67.7108%,93.9759%{opacity:0}100%{opacity:1}}
+#e42_4{animation:e42_4 26.3940s linear -1.4310s infinite}
+@keyframes e42_4{0%,32.8916%{opacity:1}33.3735%,93.9759%{opacity:0}100%{opacity:1}}
+#e43_2{animation:e43_2 26.3940s linear -1.4310s infinite}
+@keyframes e43_2{0%,34.6988%{opacity:1}35.1807%,93.9759%{opacity:0}100%{opacity:1}}
+#e43_3{animation:e43_3 26.3940s linear -1.4310s infinite}
+@keyframes e43_3{0%,34.0964%{opacity:1}34.5783%,93.9759%{opacity:0}100%{opacity:1}}
+#e43_4{animation:e43_4 26.3940s linear -1.4310s infinite}
+@keyframes e43_4{0%,33.4940%{opacity:1}33.9759%,93.9759%{opacity:0}100%{opacity:1}}
+#e43_6{animation:e43_6 26.3940s linear -1.4310s infinite}
+@keyframes e43_6{0%,62.4096%{opacity:1}62.8916%,93.9759%{opacity:0}100%{opacity:1}}
+#e44_0{animation:e44_0 26.3940s linear -1.4310s infinite}
+@keyframes e44_0{0%,78.6747%{opacity:1}79.1566%,93.9759%{opacity:0}100%{opacity:1}}
+#e44_1{animation:e44_1 26.3940s linear -1.4310s infinite}
+@keyframes e44_1{0%,35.9036%{opacity:1}36.3855%,93.9759%{opacity:0}100%{opacity:1}}
+#e44_2{animation:e44_2 26.3940s linear -1.4310s infinite}
+@keyframes e44_2{0%,35.3012%{opacity:1}35.7831%,93.9759%{opacity:0}100%{opacity:1}}
+#e45_1{animation:e45_1 26.3940s linear -1.4310s infinite}
+@keyframes e45_1{0%,36.5060%{opacity:1}36.9880%,93.9759%{opacity:0}100%{opacity:1}}
+#e46_0{animation:e46_0 26.3940s linear -1.4310s infinite}
+@keyframes e46_0{0%,37.7108%{opacity:1}38.1928%,93.9759%{opacity:0}100%{opacity:1}}
+#e46_3{animation:e46_3 26.3940s linear -1.4310s infinite}
+@keyframes e46_3{0%,58.7952%{opacity:1}59.2771%,93.9759%{opacity:0}100%{opacity:1}}
+#e46_4{animation:e46_4 26.3940s linear -1.4310s infinite}
+@keyframes e46_4{0%,59.3976%{opacity:1}59.8795%,93.9759%{opacity:0}100%{opacity:1}}
+#e46_5{animation:e46_5 26.3940s linear -1.4310s infinite}
+@keyframes e46_5{0%,60.0000%{opacity:1}60.4819%,93.9759%{opacity:0}100%{opacity:1}}
+#e47_0{animation:e47_0 26.3940s linear -1.4310s infinite}
+@keyframes e47_0{0%,38.3133%{opacity:1}38.7952%,93.9759%{opacity:0}100%{opacity:1}}
+#e47_3{animation:e47_3 26.3940s linear -1.4310s infinite}
+@keyframes e47_3{0%,58.1928%{opacity:1}58.6747%,93.9759%{opacity:0}100%{opacity:1}}
+#e48_0{animation:e48_0 26.3940s linear -1.4310s infinite}
+@keyframes e48_0{0%,38.9157%{opacity:1}39.3976%,93.9759%{opacity:0}100%{opacity:1}}
+#e48_2{animation:e48_2 26.3940s linear -1.4310s infinite}
+@keyframes e48_2{0%,47.3494%{opacity:1}47.8313%,93.9759%{opacity:0}100%{opacity:1}}
+#e48_3{animation:e48_3 26.3940s linear -1.4310s infinite}
+@keyframes e48_3{0%,47.9518%{opacity:1}48.4337%,93.9759%{opacity:0}100%{opacity:1}}
+#e48_4{animation:e48_4 26.3940s linear -1.4310s infinite}
+@keyframes e48_4{0%,49.7590%{opacity:1}50.2410%,93.9759%{opacity:0}100%{opacity:1}}
+#e48_6{animation:e48_6 26.3940s linear -1.4310s infinite}
+@keyframes e48_6{0%,50.9639%{opacity:1}51.4458%,93.9759%{opacity:0}100%{opacity:1}}
+#e49_0{animation:e49_0 26.3940s linear -1.4310s infinite}
+@keyframes e49_0{0%,39.5181%{opacity:1}40.0000%,93.9759%{opacity:0}100%{opacity:1}}
+#e49_1{animation:e49_1 26.3940s linear -1.4310s infinite}
+@keyframes e49_1{0%,46.1446%{opacity:1}46.6265%,93.9759%{opacity:0}100%{opacity:1}}
+#e49_2{animation:e49_2 26.3940s linear -1.4310s infinite}
+@keyframes e49_2{0%,45.5422%{opacity:1}46.0241%,93.9759%{opacity:0}100%{opacity:1}}
+#e49_3{animation:e49_3 26.3940s linear -1.4310s infinite}
+@keyframes e49_3{0%,48.5542%{opacity:1}49.0361%,93.9759%{opacity:0}100%{opacity:1}}
+#e50_0{animation:e50_0 26.3940s linear -1.4310s infinite}
+@keyframes e50_0{0%,40.1205%{opacity:1}40.6024%,93.9759%{opacity:0}100%{opacity:1}}
+#e50_2{animation:e50_2 26.3940s linear -1.4310s infinite}
+@keyframes e50_2{0%,44.9398%{opacity:1}45.4217%,93.9759%{opacity:0}100%{opacity:1}}
+#e50_3{animation:e50_3 26.3940s linear -1.4310s infinite}
+@keyframes e50_3{0%,44.3373%{opacity:1}44.8193%,93.9759%{opacity:0}100%{opacity:1}}
+#e51_1{animation:e51_1 26.3940s linear -1.4310s infinite}
+@keyframes e51_1{0%,42.5301%{opacity:1}43.0120%,93.9759%{opacity:0}100%{opacity:1}}
+#e51_2{animation:e51_2 26.3940s linear -1.4310s infinite}
+@keyframes e51_2{0%,43.1325%{opacity:1}43.6145%,93.9759%{opacity:0}100%{opacity:1}}
+#e51_3{animation:e51_3 26.3940s linear -1.4310s infinite}
+@keyframes e51_3{0%,43.7349%{opacity:1}44.2169%,93.9759%{opacity:0}100%{opacity:1}}
+#e51_6{animation:e51_6 26.3940s linear -1.4310s infinite}
+@keyframes e51_6{0%,52.7711%{opacity:1}53.2530%,93.9759%{opacity:0}100%{opacity:1}}
+#e52_0{animation:e52_0 26.3940s linear -1.4310s infinite}
+@keyframes e52_0{0%,41.3253%{opacity:1}41.8072%,93.9759%{opacity:0}100%{opacity:1}}
+#e52_4{animation:e52_4 26.3940s linear -1.4310s infinite}
+@keyframes e52_4{0%,54.5783%{opacity:1}55.0602%,93.9759%{opacity:0}100%{opacity:1}}
+ .snake{animation-delay:-1.4310s}
+}
+</style>
+<rect x=".8" y=".8" width="1198.4" height="559.4" rx="23" fill="url(#night)" stroke="#2b3d62" stroke-width="1.6"/>
+<path d="M40 167H1160" stroke="#354568" stroke-width="1.5"/>
+<text x="211" y="84" text-anchor="middle" font-size="65" font-weight="650" fill="#ffbf92">281</text>
+<text x="211" y="134" text-anchor="middle" font-size="36" font-weight="500" fill="#c2d0eb">Contributions</text>
+<text x="606" y="84" text-anchor="middle" font-size="65" font-weight="650" fill="#f5f8ff">19</text>
+<text x="606" y="134" text-anchor="middle" font-size="36" font-weight="500" fill="#c2d0eb">Public repos</text>
+<text x="991" y="84" text-anchor="middle" font-size="65" font-weight="650" fill="#f5f8ff">25</text>
+<text x="991" y="134" text-anchor="middle" font-size="36" font-weight="500" fill="#c2d0eb">Stars</text>
+<text x="48" y="215" text-anchor="start" font-size="35" font-weight="600" fill="#f5f8ff">Top languages</text>
+<text x="1152" y="215" text-anchor="end" font-size="30" font-weight="500" fill="#b0c2df">by repository</text>
+<rect x="48.00" y="236" width="273.00" height="15" rx="4" fill="#8cbaff"><title>C · 3</title></rect>
+<circle cx="54.00" cy="289" r="9" fill="#8cbaff"/>
+<text x="75" y="300" text-anchor="start" font-size="33" font-weight="500" fill="#dfebff">C</text>
+<rect x="324.00" y="236" width="181.00" height="15" rx="4" fill="#a59fea"><title>GDScript · 2</title></rect>
+<circle cx="164.40" cy="289" r="9" fill="#a59fea"/>
+<text x="185.4" y="300" text-anchor="start" font-size="33" font-weight="500" fill="#dfebff">GDScript</text>
+<rect x="508.00" y="236" width="181.00" height="15" rx="4" fill="#ffb489"><title>HTML · 2</title></rect>
+<circle cx="442.80" cy="289" r="9" fill="#ffb489"/>
+<text x="463.8" y="300" text-anchor="start" font-size="33" font-weight="500" fill="#dfebff">HTML</text>
+<rect x="692.00" y="236" width="181.00" height="15" rx="4" fill="#84d7d2"><title>TypeScript · 2</title></rect>
+<circle cx="625.20" cy="289" r="9" fill="#84d7d2"/>
+<text x="646.2" y="300" text-anchor="start" font-size="33" font-weight="500" fill="#dfebff">TypeScript</text>
+<rect x="876.00" y="236" width="273.00" height="15" rx="4" fill="#657da4"><title>Other · 3</title></rect>
+<circle cx="951.60" cy="289" r="9" fill="#657da4"/>
+<text x="972.6" y="300" text-anchor="start" font-size="33" font-weight="500" fill="#dfebff">Other</text>
+<text x="40" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Jan</text>
+<text x="145.66" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Feb</text>
+<text x="230.189" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Mar</text>
+<text x="314.717" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Apr</text>
+<text x="399.245" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">May</text>
+<text x="504.906" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Jun</text>
+<text x="589.434" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Jul</text>
+<text x="673.962" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Aug</text>
+<text x="779.623" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Sep</text>
+<text x="864.151" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Oct</text>
+<text x="969.811" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Nov</text>
+<text x="1054.34" y="358" text-anchor="start" font-size="23" font-weight="500" fill="#a1b5d9">Dec</text>
+<g transform="translate(50.57 380)" clip-path="url(#board)">
+<use href="#cell" x="0.00" y="0.00" fill="#26385b"/>
+<use href="#cell" x="0.00" y="21.13" fill="#26385b"/>
+<use href="#cell" x="0.00" y="42.26" fill="#26385b"/>
+<use href="#cell" x="0.00" y="63.40" fill="#26385b"/>
+<use href="#cell" x="0.00" y="84.53" fill="#26385b"/>
+<use href="#cell" x="0.00" y="105.66" fill="#26385b"/>
+<use href="#cell" x="0.00" y="126.79" fill="#26385b"/>
+<use href="#cell" x="21.13" y="0.00" fill="#26385b"/>
+<use href="#cell" x="21.13" y="21.13" fill="#26385b"/>
+<use href="#cell" x="21.13" y="42.26" fill="#26385b"/>
+<use href="#cell" x="21.13" y="63.40" fill="#26385b"/>
+<use href="#cell" x="21.13" y="84.53" fill="#26385b"/>
+<use href="#cell" x="21.13" y="105.66" fill="#26385b"/>
+<use href="#cell" x="21.13" y="126.79" fill="#26385b"/>
+<use href="#cell" x="42.26" y="0.00" fill="#26385b"/>
+<use href="#cell" x="42.26" y="21.13" fill="#26385b"/>
+<use href="#cell" x="42.26" y="42.26" fill="#26385b"/>
+<use href="#cell" x="42.26" y="63.40" fill="#26385b"/>
+<use href="#cell" x="42.26" y="84.53" fill="#26385b"/>
+<use href="#cell" x="42.26" y="105.66" fill="#26385b"/>
+<use href="#cell" x="42.26" y="126.79" fill="#26385b"/>
+<use href="#cell" x="63.40" y="0.00" fill="#26385b"/>
+<use href="#cell" x="63.40" y="21.13" fill="#26385b"/>
+<use href="#cell" x="63.40" y="42.26" fill="#26385b"/>
+<use href="#cell" x="63.40" y="63.40" fill="#26385b"/>
+<use href="#cell" x="63.40" y="84.53" fill="#26385b"/>
+<use href="#cell" x="63.40" y="105.66" fill="#26385b"/>
+<use href="#cell" x="63.40" y="126.79" fill="#26385b"/>
+<use href="#cell" x="84.53" y="0.00" fill="#26385b"/>
+<use href="#cell" x="84.53" y="21.13" fill="#26385b"/>
+<use href="#cell" x="84.53" y="42.26" fill="#26385b"/>
+<use href="#cell" x="84.53" y="63.40" fill="#26385b"/>
+<use href="#cell" x="84.53" y="84.53" fill="#26385b"/>
+<use href="#cell" x="84.53" y="105.66" fill="#26385b"/>
+<use href="#cell" x="84.53" y="126.79" fill="#26385b"/>
+<use href="#cell" x="105.66" y="0.00" fill="#26385b"/>
+<use href="#cell" x="105.66" y="21.13" fill="#26385b"/>
+<use href="#cell" x="105.66" y="42.26" fill="#26385b"/>
+<use href="#cell" x="105.66" y="63.40" fill="#26385b"/>
+<use href="#cell" x="105.66" y="84.53" fill="#26385b"/>
+<use href="#cell" x="105.66" y="105.66" fill="#26385b"/>
+<use href="#cell" x="105.66" y="126.79" fill="#26385b"/>
+<use href="#cell" x="126.79" y="0.00" fill="#26385b"/>
+<use href="#cell" x="126.79" y="21.13" fill="#26385b"/>
+<use href="#cell" x="126.79" y="42.26" fill="#26385b"/>
+<use href="#cell" x="126.79" y="63.40" fill="#26385b"/>
+<use href="#cell" x="126.79" y="84.53" fill="#26385b"/>
+<use href="#cell" x="126.79" y="105.66" fill="#26385b"/>
+<use href="#cell" x="126.79" y="126.79" fill="#26385b"/>
+<use href="#cell" x="147.92" y="0.00" fill="#26385b"/>
+<use href="#cell" x="147.92" y="21.13" fill="#26385b"/>
+<use href="#cell" x="147.92" y="42.26" fill="#26385b"/>
+<use href="#cell" x="147.92" y="63.40" fill="#26385b"/>
+<use href="#cell" x="147.92" y="84.53" fill="#26385b"/>
+<use href="#cell" x="147.92" y="105.66" fill="#26385b"/>
+<use href="#cell" x="147.92" y="126.79" fill="#26385b"/>
+<use href="#cell" x="169.06" y="0.00" fill="#26385b"/>
+<use href="#cell" x="169.06" y="21.13" fill="#26385b"/>
+<use href="#cell" x="169.06" y="42.26" fill="#26385b"/>
+<use href="#cell" x="169.06" y="63.40" fill="#26385b"/>
+<use href="#cell" x="169.06" y="84.53" fill="#26385b"/>
+<use href="#cell" x="169.06" y="105.66" fill="#26385b"/>
+<use href="#cell" x="169.06" y="126.79" fill="#26385b"/>
+<use href="#cell" x="190.19" y="0.00" fill="#26385b"/>
+<use href="#cell" x="190.19" y="21.13" fill="#26385b"/>
+<use href="#cell" x="190.19" y="42.26" fill="#26385b"/>
+<use href="#cell" x="190.19" y="63.40" fill="#26385b"/>
+<use href="#cell" x="190.19" y="84.53" fill="#26385b"/>
+<use href="#cell" x="190.19" y="105.66" fill="#26385b"/>
+<use href="#cell" x="190.19" y="126.79" fill="#26385b"/>
+<use href="#cell" x="211.32" y="0.00" fill="#26385b"/>
+<use href="#cell" x="211.32" y="21.13" fill="#26385b"/>
+<use href="#cell" x="211.32" y="42.26" fill="#26385b"/>
+<use href="#cell" x="211.32" y="63.40" fill="#26385b"/>
+<use href="#cell" x="211.32" y="84.53" fill="#26385b"/>
+<use href="#cell" x="211.32" y="105.66" fill="#26385b"/>
+<use href="#cell" x="211.32" y="126.79" fill="#26385b"/>
+<use href="#cell" x="232.45" y="0.00" fill="#26385b"/>
+<use href="#cell" x="232.45" y="21.13" fill="#26385b"/>
+<use href="#cell" x="232.45" y="42.26" fill="#26385b"/>
+<use href="#cell" x="232.45" y="63.40" fill="#26385b"/>
+<use href="#cell" x="232.45" y="84.53" fill="#26385b"/>
+<use href="#cell" x="232.45" y="105.66" fill="#26385b"/>
+<use id="e11_5" href="#cell" x="232.45" y="105.66" fill="#4468a6"/>
+<use href="#cell" x="232.45" y="126.79" fill="#26385b"/>
+<use href="#cell" x="253.58" y="0.00" fill="#26385b"/>
+<use href="#cell" x="253.58" y="21.13" fill="#26385b"/>
+<use href="#cell" x="253.58" y="42.26" fill="#26385b"/>
+<use href="#cell" x="253.58" y="63.40" fill="#26385b"/>
+<use href="#cell" x="253.58" y="84.53" fill="#26385b"/>
+<use href="#cell" x="253.58" y="105.66" fill="#26385b"/>
+<use href="#cell" x="253.58" y="126.79" fill="#26385b"/>
+<use href="#cell" x="274.72" y="0.00" fill="#26385b"/>
+<use href="#cell" x="274.72" y="21.13" fill="#26385b"/>
+<use id="e13_1" href="#cell" x="274.72" y="21.13" fill="#4468a6"/>
+<use href="#cell" x="274.72" y="42.26" fill="#26385b"/>
+<use href="#cell" x="274.72" y="63.40" fill="#26385b"/>
+<use href="#cell" x="274.72" y="84.53" fill="#26385b"/>
+<use href="#cell" x="274.72" y="105.66" fill="#26385b"/>
+<use href="#cell" x="274.72" y="126.79" fill="#26385b"/>
+<use href="#cell" x="295.85" y="0.00" fill="#26385b"/>
+<use href="#cell" x="295.85" y="21.13" fill="#26385b"/>
+<use href="#cell" x="295.85" y="42.26" fill="#26385b"/>
+<use href="#cell" x="295.85" y="63.40" fill="#26385b"/>
+<use href="#cell" x="295.85" y="84.53" fill="#26385b"/>
+<use href="#cell" x="295.85" y="105.66" fill="#26385b"/>
+<use href="#cell" x="295.85" y="126.79" fill="#26385b"/>
+<use href="#cell" x="316.98" y="0.00" fill="#26385b"/>
+<use href="#cell" x="316.98" y="21.13" fill="#26385b"/>
+<use href="#cell" x="316.98" y="42.26" fill="#26385b"/>
+<use href="#cell" x="316.98" y="63.40" fill="#26385b"/>
+<use href="#cell" x="316.98" y="84.53" fill="#26385b"/>
+<use href="#cell" x="316.98" y="105.66" fill="#26385b"/>
+<use href="#cell" x="316.98" y="126.79" fill="#26385b"/>
+<use href="#cell" x="338.11" y="0.00" fill="#26385b"/>
+<use href="#cell" x="338.11" y="21.13" fill="#26385b"/>
+<use href="#cell" x="338.11" y="42.26" fill="#26385b"/>
+<use href="#cell" x="338.11" y="63.40" fill="#26385b"/>
+<use href="#cell" x="338.11" y="84.53" fill="#26385b"/>
+<use href="#cell" x="338.11" y="105.66" fill="#26385b"/>
+<use href="#cell" x="338.11" y="126.79" fill="#26385b"/>
+<use href="#cell" x="359.25" y="0.00" fill="#26385b"/>
+<use href="#cell" x="359.25" y="21.13" fill="#26385b"/>
+<use href="#cell" x="359.25" y="42.26" fill="#26385b"/>
+<use href="#cell" x="359.25" y="63.40" fill="#26385b"/>
+<use href="#cell" x="359.25" y="84.53" fill="#26385b"/>
+<use href="#cell" x="359.25" y="105.66" fill="#26385b"/>
+<use href="#cell" x="359.25" y="126.79" fill="#26385b"/>
+<use href="#cell" x="380.38" y="0.00" fill="#26385b"/>
+<use href="#cell" x="380.38" y="21.13" fill="#26385b"/>
+<use href="#cell" x="380.38" y="42.26" fill="#26385b"/>
+<use href="#cell" x="380.38" y="63.40" fill="#26385b"/>
+<use href="#cell" x="380.38" y="84.53" fill="#26385b"/>
+<use href="#cell" x="380.38" y="105.66" fill="#26385b"/>
+<use href="#cell" x="380.38" y="126.79" fill="#26385b"/>
+<use href="#cell" x="401.51" y="0.00" fill="#26385b"/>
+<use href="#cell" x="401.51" y="21.13" fill="#26385b"/>
+<use href="#cell" x="401.51" y="42.26" fill="#26385b"/>
+<use href="#cell" x="401.51" y="63.40" fill="#26385b"/>
+<use href="#cell" x="401.51" y="84.53" fill="#26385b"/>
+<use href="#cell" x="401.51" y="105.66" fill="#26385b"/>
+<use href="#cell" x="401.51" y="126.79" fill="#26385b"/>
+<use href="#cell" x="422.64" y="0.00" fill="#26385b"/>
+<use href="#cell" x="422.64" y="21.13" fill="#26385b"/>
+<use href="#cell" x="422.64" y="42.26" fill="#26385b"/>
+<use href="#cell" x="422.64" y="63.40" fill="#26385b"/>
+<use href="#cell" x="422.64" y="84.53" fill="#26385b"/>
+<use href="#cell" x="422.64" y="105.66" fill="#26385b"/>
+<use href="#cell" x="422.64" y="126.79" fill="#26385b"/>
+<use href="#cell" x="443.77" y="0.00" fill="#26385b"/>
+<use href="#cell" x="443.77" y="21.13" fill="#26385b"/>
+<use href="#cell" x="443.77" y="42.26" fill="#26385b"/>
+<use href="#cell" x="443.77" y="63.40" fill="#26385b"/>
+<use href="#cell" x="443.77" y="84.53" fill="#26385b"/>
+<use href="#cell" x="443.77" y="105.66" fill="#26385b"/>
+<use href="#cell" x="443.77" y="126.79" fill="#26385b"/>
+<use href="#cell" x="464.91" y="0.00" fill="#26385b"/>
+<use href="#cell" x="464.91" y="21.13" fill="#26385b"/>
+<use href="#cell" x="464.91" y="42.26" fill="#26385b"/>
+<use href="#cell" x="464.91" y="63.40" fill="#26385b"/>
+<use href="#cell" x="464.91" y="84.53" fill="#26385b"/>
+<use href="#cell" x="464.91" y="105.66" fill="#26385b"/>
+<use href="#cell" x="464.91" y="126.79" fill="#26385b"/>
+<use href="#cell" x="486.04" y="0.00" fill="#26385b"/>
+<use href="#cell" x="486.04" y="21.13" fill="#26385b"/>
+<use href="#cell" x="486.04" y="42.26" fill="#26385b"/>
+<use href="#cell" x="486.04" y="63.40" fill="#26385b"/>
+<use href="#cell" x="486.04" y="84.53" fill="#26385b"/>
+<use href="#cell" x="486.04" y="105.66" fill="#26385b"/>
+<use href="#cell" x="486.04" y="126.79" fill="#26385b"/>
+<use href="#cell" x="507.17" y="0.00" fill="#26385b"/>
+<use href="#cell" x="507.17" y="21.13" fill="#26385b"/>
+<use href="#cell" x="507.17" y="42.26" fill="#26385b"/>
+<use href="#cell" x="507.17" y="63.40" fill="#26385b"/>
+<use href="#cell" x="507.17" y="84.53" fill="#26385b"/>
+<use href="#cell" x="507.17" y="105.66" fill="#26385b"/>
+<use href="#cell" x="507.17" y="126.79" fill="#26385b"/>
+<use href="#cell" x="528.30" y="0.00" fill="#26385b"/>
+<use href="#cell" x="528.30" y="21.13" fill="#26385b"/>
+<use href="#cell" x="528.30" y="42.26" fill="#26385b"/>
+<use href="#cell" x="528.30" y="63.40" fill="#26385b"/>
+<use href="#cell" x="528.30" y="84.53" fill="#26385b"/>
+<use href="#cell" x="528.30" y="105.66" fill="#26385b"/>
+<use href="#cell" x="528.30" y="126.79" fill="#26385b"/>
+<use href="#cell" x="549.43" y="0.00" fill="#26385b"/>
+<use href="#cell" x="549.43" y="21.13" fill="#26385b"/>
+<use href="#cell" x="549.43" y="42.26" fill="#26385b"/>
+<use href="#cell" x="549.43" y="63.40" fill="#26385b"/>
+<use href="#cell" x="549.43" y="84.53" fill="#26385b"/>
+<use href="#cell" x="549.43" y="105.66" fill="#26385b"/>
+<use href="#cell" x="549.43" y="126.79" fill="#26385b"/>
+<use href="#cell" x="570.57" y="0.00" fill="#26385b"/>
+<use href="#cell" x="570.57" y="21.13" fill="#26385b"/>
+<use href="#cell" x="570.57" y="42.26" fill="#26385b"/>
+<use href="#cell" x="570.57" y="63.40" fill="#26385b"/>
+<use href="#cell" x="570.57" y="84.53" fill="#26385b"/>
+<use href="#cell" x="570.57" y="105.66" fill="#26385b"/>
+<use href="#cell" x="570.57" y="126.79" fill="#26385b"/>
+<use href="#cell" x="591.70" y="0.00" fill="#26385b"/>
+<use href="#cell" x="591.70" y="21.13" fill="#26385b"/>
+<use href="#cell" x="591.70" y="42.26" fill="#26385b"/>
+<use href="#cell" x="591.70" y="63.40" fill="#26385b"/>
+<use href="#cell" x="591.70" y="84.53" fill="#26385b"/>
+<use href="#cell" x="591.70" y="105.66" fill="#26385b"/>
+<use href="#cell" x="591.70" y="126.79" fill="#26385b"/>
+<use href="#cell" x="612.83" y="0.00" fill="#26385b"/>
+<use href="#cell" x="612.83" y="21.13" fill="#26385b"/>
+<use href="#cell" x="612.83" y="42.26" fill="#26385b"/>
+<use id="e29_2" href="#cell" x="612.83" y="42.26" fill="#608bda"/>
+<use href="#cell" x="612.83" y="63.40" fill="#26385b"/>
+<use id="e29_3" href="#cell" x="612.83" y="63.40" fill="#4468a6"/>
+<use href="#cell" x="612.83" y="84.53" fill="#26385b"/>
+<use id="e29_4" href="#cell" x="612.83" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="612.83" y="105.66" fill="#26385b"/>
+<use id="e29_5" href="#cell" x="612.83" y="105.66" fill="#4468a6"/>
+<use href="#cell" x="612.83" y="126.79" fill="#26385b"/>
+<use id="e29_6" href="#cell" x="612.83" y="126.79" fill="#4468a6"/>
+<use href="#cell" x="633.96" y="0.00" fill="#26385b"/>
+<use href="#cell" x="633.96" y="21.13" fill="#26385b"/>
+<use href="#cell" x="633.96" y="42.26" fill="#26385b"/>
+<use href="#cell" x="633.96" y="63.40" fill="#26385b"/>
+<use href="#cell" x="633.96" y="84.53" fill="#26385b"/>
+<use href="#cell" x="633.96" y="105.66" fill="#26385b"/>
+<use href="#cell" x="633.96" y="126.79" fill="#26385b"/>
+<use href="#cell" x="655.09" y="0.00" fill="#26385b"/>
+<use href="#cell" x="655.09" y="21.13" fill="#26385b"/>
+<use href="#cell" x="655.09" y="42.26" fill="#26385b"/>
+<use href="#cell" x="655.09" y="63.40" fill="#26385b"/>
+<use href="#cell" x="655.09" y="84.53" fill="#26385b"/>
+<use href="#cell" x="655.09" y="105.66" fill="#26385b"/>
+<use href="#cell" x="655.09" y="126.79" fill="#26385b"/>
+<use href="#cell" x="676.23" y="0.00" fill="#26385b"/>
+<use href="#cell" x="676.23" y="21.13" fill="#26385b"/>
+<use href="#cell" x="676.23" y="42.26" fill="#26385b"/>
+<use href="#cell" x="676.23" y="63.40" fill="#26385b"/>
+<use href="#cell" x="676.23" y="84.53" fill="#26385b"/>
+<use href="#cell" x="676.23" y="105.66" fill="#26385b"/>
+<use href="#cell" x="676.23" y="126.79" fill="#26385b"/>
+<use href="#cell" x="697.36" y="0.00" fill="#26385b"/>
+<use href="#cell" x="697.36" y="21.13" fill="#26385b"/>
+<use href="#cell" x="697.36" y="42.26" fill="#26385b"/>
+<use href="#cell" x="697.36" y="63.40" fill="#26385b"/>
+<use href="#cell" x="697.36" y="84.53" fill="#26385b"/>
+<use href="#cell" x="697.36" y="105.66" fill="#26385b"/>
+<use href="#cell" x="697.36" y="126.79" fill="#26385b"/>
+<use href="#cell" x="718.49" y="0.00" fill="#26385b"/>
+<use href="#cell" x="718.49" y="21.13" fill="#26385b"/>
+<use href="#cell" x="718.49" y="42.26" fill="#26385b"/>
+<use href="#cell" x="718.49" y="63.40" fill="#26385b"/>
+<use href="#cell" x="718.49" y="84.53" fill="#26385b"/>
+<use href="#cell" x="718.49" y="105.66" fill="#26385b"/>
+<use href="#cell" x="718.49" y="126.79" fill="#26385b"/>
+<use href="#cell" x="739.62" y="0.00" fill="#26385b"/>
+<use href="#cell" x="739.62" y="21.13" fill="#26385b"/>
+<use href="#cell" x="739.62" y="42.26" fill="#26385b"/>
+<use href="#cell" x="739.62" y="63.40" fill="#26385b"/>
+<use href="#cell" x="739.62" y="84.53" fill="#26385b"/>
+<use href="#cell" x="739.62" y="105.66" fill="#26385b"/>
+<use href="#cell" x="739.62" y="126.79" fill="#26385b"/>
+<use href="#cell" x="760.75" y="0.00" fill="#26385b"/>
+<use href="#cell" x="760.75" y="21.13" fill="#26385b"/>
+<use href="#cell" x="760.75" y="42.26" fill="#26385b"/>
+<use href="#cell" x="760.75" y="63.40" fill="#26385b"/>
+<use href="#cell" x="760.75" y="84.53" fill="#26385b"/>
+<use id="e36_4" href="#cell" x="760.75" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="760.75" y="105.66" fill="#26385b"/>
+<use href="#cell" x="760.75" y="126.79" fill="#26385b"/>
+<use href="#cell" x="781.89" y="0.00" fill="#26385b"/>
+<use href="#cell" x="781.89" y="21.13" fill="#26385b"/>
+<use href="#cell" x="781.89" y="42.26" fill="#26385b"/>
+<use href="#cell" x="781.89" y="63.40" fill="#26385b"/>
+<use href="#cell" x="781.89" y="84.53" fill="#26385b"/>
+<use href="#cell" x="781.89" y="105.66" fill="#26385b"/>
+<use href="#cell" x="781.89" y="126.79" fill="#26385b"/>
+<use href="#cell" x="803.02" y="0.00" fill="#26385b"/>
+<use href="#cell" x="803.02" y="21.13" fill="#26385b"/>
+<use href="#cell" x="803.02" y="42.26" fill="#26385b"/>
+<use href="#cell" x="803.02" y="63.40" fill="#26385b"/>
+<use href="#cell" x="803.02" y="84.53" fill="#26385b"/>
+<use href="#cell" x="803.02" y="105.66" fill="#26385b"/>
+<use href="#cell" x="803.02" y="126.79" fill="#26385b"/>
+<use href="#cell" x="824.15" y="0.00" fill="#26385b"/>
+<use href="#cell" x="824.15" y="21.13" fill="#26385b"/>
+<use href="#cell" x="824.15" y="42.26" fill="#26385b"/>
+<use href="#cell" x="824.15" y="63.40" fill="#26385b"/>
+<use href="#cell" x="824.15" y="84.53" fill="#26385b"/>
+<use href="#cell" x="824.15" y="105.66" fill="#26385b"/>
+<use href="#cell" x="824.15" y="126.79" fill="#26385b"/>
+<use href="#cell" x="845.28" y="0.00" fill="#26385b"/>
+<use href="#cell" x="845.28" y="21.13" fill="#26385b"/>
+<use href="#cell" x="845.28" y="42.26" fill="#26385b"/>
+<use href="#cell" x="845.28" y="63.40" fill="#26385b"/>
+<use href="#cell" x="845.28" y="84.53" fill="#26385b"/>
+<use href="#cell" x="845.28" y="105.66" fill="#26385b"/>
+<use href="#cell" x="845.28" y="126.79" fill="#26385b"/>
+<use id="e40_6" href="#cell" x="845.28" y="126.79" fill="#4468a6"/>
+<use href="#cell" x="866.42" y="0.00" fill="#26385b"/>
+<use id="e41_0" href="#cell" x="866.42" y="0.00" fill="#4468a6"/>
+<use href="#cell" x="866.42" y="21.13" fill="#26385b"/>
+<use href="#cell" x="866.42" y="42.26" fill="#26385b"/>
+<use href="#cell" x="866.42" y="63.40" fill="#26385b"/>
+<use href="#cell" x="866.42" y="84.53" fill="#26385b"/>
+<use id="e41_4" href="#cell" x="866.42" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="866.42" y="105.66" fill="#26385b"/>
+<use href="#cell" x="866.42" y="126.79" fill="#26385b"/>
+<use href="#cell" x="887.55" y="0.00" fill="#26385b"/>
+<use id="e42_0" href="#cell" x="887.55" y="0.00" fill="#4468a6"/>
+<use href="#cell" x="887.55" y="21.13" fill="#26385b"/>
+<use id="e42_1" href="#cell" x="887.55" y="21.13" fill="#4468a6"/>
+<use href="#cell" x="887.55" y="42.26" fill="#26385b"/>
+<use id="e42_2" href="#cell" x="887.55" y="42.26" fill="#4468a6"/>
+<use href="#cell" x="887.55" y="63.40" fill="#26385b"/>
+<use id="e42_3" href="#cell" x="887.55" y="63.40" fill="#4468a6"/>
+<use href="#cell" x="887.55" y="84.53" fill="#26385b"/>
+<use id="e42_4" href="#cell" x="887.55" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="887.55" y="105.66" fill="#26385b"/>
+<use href="#cell" x="887.55" y="126.79" fill="#26385b"/>
+<use href="#cell" x="908.68" y="0.00" fill="#26385b"/>
+<use href="#cell" x="908.68" y="21.13" fill="#26385b"/>
+<use href="#cell" x="908.68" y="42.26" fill="#26385b"/>
+<use id="e43_2" href="#cell" x="908.68" y="42.26" fill="#4468a6"/>
+<use href="#cell" x="908.68" y="63.40" fill="#26385b"/>
+<use id="e43_3" href="#cell" x="908.68" y="63.40" fill="#608bda"/>
+<use href="#cell" x="908.68" y="84.53" fill="#26385b"/>
+<use id="e43_4" href="#cell" x="908.68" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="908.68" y="105.66" fill="#26385b"/>
+<use href="#cell" x="908.68" y="126.79" fill="#26385b"/>
+<use id="e43_6" href="#cell" x="908.68" y="126.79" fill="#4468a6"/>
+<use href="#cell" x="929.81" y="0.00" fill="#26385b"/>
+<use id="e44_0" href="#cell" x="929.81" y="0.00" fill="#4468a6"/>
+<use href="#cell" x="929.81" y="21.13" fill="#26385b"/>
+<use id="e44_1" href="#cell" x="929.81" y="21.13" fill="#4468a6"/>
+<use href="#cell" x="929.81" y="42.26" fill="#26385b"/>
+<use id="e44_2" href="#cell" x="929.81" y="42.26" fill="#4468a6"/>
+<use href="#cell" x="929.81" y="63.40" fill="#26385b"/>
+<use href="#cell" x="929.81" y="84.53" fill="#26385b"/>
+<use href="#cell" x="929.81" y="105.66" fill="#26385b"/>
+<use href="#cell" x="929.81" y="126.79" fill="#26385b"/>
+<use href="#cell" x="950.94" y="0.00" fill="#26385b"/>
+<use href="#cell" x="950.94" y="21.13" fill="#26385b"/>
+<use id="e45_1" href="#cell" x="950.94" y="21.13" fill="#4468a6"/>
+<use href="#cell" x="950.94" y="42.26" fill="#26385b"/>
+<use href="#cell" x="950.94" y="63.40" fill="#26385b"/>
+<use href="#cell" x="950.94" y="84.53" fill="#26385b"/>
+<use href="#cell" x="950.94" y="105.66" fill="#26385b"/>
+<use href="#cell" x="950.94" y="126.79" fill="#26385b"/>
+<use href="#cell" x="972.08" y="0.00" fill="#26385b"/>
+<use id="e46_0" href="#cell" x="972.08" y="0.00" fill="#608bda"/>
+<use href="#cell" x="972.08" y="21.13" fill="#26385b"/>
+<use href="#cell" x="972.08" y="42.26" fill="#26385b"/>
+<use href="#cell" x="972.08" y="63.40" fill="#26385b"/>
+<use id="e46_3" href="#cell" x="972.08" y="63.40" fill="#4468a6"/>
+<use href="#cell" x="972.08" y="84.53" fill="#26385b"/>
+<use id="e46_4" href="#cell" x="972.08" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="972.08" y="105.66" fill="#26385b"/>
+<use id="e46_5" href="#cell" x="972.08" y="105.66" fill="#4468a6"/>
+<use href="#cell" x="972.08" y="126.79" fill="#26385b"/>
+<use href="#cell" x="993.21" y="0.00" fill="#26385b"/>
+<use id="e47_0" href="#cell" x="993.21" y="0.00" fill="#608bda"/>
+<use href="#cell" x="993.21" y="21.13" fill="#26385b"/>
+<use href="#cell" x="993.21" y="42.26" fill="#26385b"/>
+<use href="#cell" x="993.21" y="63.40" fill="#26385b"/>
+<use id="e47_3" href="#cell" x="993.21" y="63.40" fill="#c7e3ff"/>
+<use href="#cell" x="993.21" y="84.53" fill="#26385b"/>
+<use href="#cell" x="993.21" y="105.66" fill="#26385b"/>
+<use href="#cell" x="993.21" y="126.79" fill="#26385b"/>
+<use href="#cell" x="1014.34" y="0.00" fill="#26385b"/>
+<use id="e48_0" href="#cell" x="1014.34" y="0.00" fill="#c7e3ff"/>
+<use href="#cell" x="1014.34" y="21.13" fill="#26385b"/>
+<use href="#cell" x="1014.34" y="42.26" fill="#26385b"/>
+<use id="e48_2" href="#cell" x="1014.34" y="42.26" fill="#4468a6"/>
+<use href="#cell" x="1014.34" y="63.40" fill="#26385b"/>
+<use id="e48_3" href="#cell" x="1014.34" y="63.40" fill="#4468a6"/>
+<use href="#cell" x="1014.34" y="84.53" fill="#26385b"/>
+<use id="e48_4" href="#cell" x="1014.34" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="1014.34" y="105.66" fill="#26385b"/>
+<use href="#cell" x="1014.34" y="126.79" fill="#26385b"/>
+<use id="e48_6" href="#cell" x="1014.34" y="126.79" fill="#608bda"/>
+<use href="#cell" x="1035.47" y="0.00" fill="#26385b"/>
+<use id="e49_0" href="#cell" x="1035.47" y="0.00" fill="#4468a6"/>
+<use href="#cell" x="1035.47" y="21.13" fill="#26385b"/>
+<use id="e49_1" href="#cell" x="1035.47" y="21.13" fill="#c7e3ff"/>
+<use href="#cell" x="1035.47" y="42.26" fill="#26385b"/>
+<use id="e49_2" href="#cell" x="1035.47" y="42.26" fill="#608bda"/>
+<use href="#cell" x="1035.47" y="63.40" fill="#26385b"/>
+<use id="e49_3" href="#cell" x="1035.47" y="63.40" fill="#4468a6"/>
+<use href="#cell" x="1035.47" y="84.53" fill="#26385b"/>
+<use href="#cell" x="1035.47" y="105.66" fill="#26385b"/>
+<use href="#cell" x="1035.47" y="126.79" fill="#26385b"/>
+<use href="#cell" x="1056.60" y="0.00" fill="#26385b"/>
+<use id="e50_0" href="#cell" x="1056.60" y="0.00" fill="#608bda"/>
+<use href="#cell" x="1056.60" y="21.13" fill="#26385b"/>
+<use href="#cell" x="1056.60" y="42.26" fill="#26385b"/>
+<use id="e50_2" href="#cell" x="1056.60" y="42.26" fill="#608bda"/>
+<use href="#cell" x="1056.60" y="63.40" fill="#26385b"/>
+<use id="e50_3" href="#cell" x="1056.60" y="63.40" fill="#608bda"/>
+<use href="#cell" x="1056.60" y="84.53" fill="#26385b"/>
+<use href="#cell" x="1056.60" y="105.66" fill="#26385b"/>
+<use href="#cell" x="1056.60" y="126.79" fill="#26385b"/>
+<use href="#cell" x="1077.74" y="0.00" fill="#26385b"/>
+<use href="#cell" x="1077.74" y="21.13" fill="#26385b"/>
+<use id="e51_1" href="#cell" x="1077.74" y="21.13" fill="#4468a6"/>
+<use href="#cell" x="1077.74" y="42.26" fill="#26385b"/>
+<use id="e51_2" href="#cell" x="1077.74" y="42.26" fill="#4468a6"/>
+<use href="#cell" x="1077.74" y="63.40" fill="#26385b"/>
+<use id="e51_3" href="#cell" x="1077.74" y="63.40" fill="#4468a6"/>
+<use href="#cell" x="1077.74" y="84.53" fill="#26385b"/>
+<use href="#cell" x="1077.74" y="105.66" fill="#26385b"/>
+<use href="#cell" x="1077.74" y="126.79" fill="#26385b"/>
+<use id="e51_6" href="#cell" x="1077.74" y="126.79" fill="#4468a6"/>
+<use href="#cell" x="1098.87" y="0.00" fill="#26385b"/>
+<use id="e52_0" href="#cell" x="1098.87" y="0.00" fill="#4468a6"/>
+<use href="#cell" x="1098.87" y="21.13" fill="#26385b"/>
+<use href="#cell" x="1098.87" y="42.26" fill="#26385b"/>
+<use href="#cell" x="1098.87" y="63.40" fill="#26385b"/>
+<use href="#cell" x="1098.87" y="84.53" fill="#26385b"/>
+<use id="e52_4" href="#cell" x="1098.87" y="84.53" fill="#4468a6"/>
+<g class="snake"><g class="segment" style="animation-delay:-1.4310s" transform="translate(42.26 63.40)"><rect x="-5.00" y="-5.00" width="10.00" height="10.00" rx="5" fill="#945962"/></g><g class="segment" style="animation-delay:-1.5900s" transform="translate(63.40 63.40)"><rect x="-5.55" y="-5.55" width="11.10" height="11.10" rx="5" fill="#b56762"/></g><g class="segment" style="animation-delay:-1.7490s" transform="translate(84.53 63.40)"><rect x="-6.10" y="-6.10" width="12.20" height="12.20" rx="5" fill="#d77b67"/></g><g class="segment" style="animation-delay:-1.9080s" transform="translate(105.66 63.40)"><rect x="-6.65" y="-6.65" width="13.30" height="13.30" rx="5" fill="#f48f6b"/></g><g class="segment" style="animation-delay:-2.0670s" transform="translate(126.79 63.40)"><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="5" fill="#ffa26e"/></g><g class="segment" style="animation-delay:-2.2260s" transform="translate(147.92 63.40)"><rect x="-7.75" y="-7.75" width="15.50" height="15.50" rx="5" fill="#ffb375"/></g><g class="segment" style="animation-delay:-2.3850s" transform="translate(169.06 63.40)"><rect x="-8.30" y="-8.30" width="16.60" height="16.60" rx="5" fill="#ffca91"/></g><g class="segment" style="animation-delay:-2.5440s" transform="translate(190.19 63.40)"><rect x="-8.85" y="-8.85" width="17.70" height="17.70" rx="5" fill="#ffe3b6"/><path d="M-3 -2v1m6 -1v1" stroke="#172142" stroke-linecap="round" stroke-width="3"/></g></g>
+</g>
+</svg>
