@@ -42,8 +42,8 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
 54.2169%{transform:translate(1014.34px,84.53px)}
 55.4217%{transform:translate(1014.34px,126.79px)}
 57.2289%{transform:translate(1077.74px,126.79px)}
-58.4337%{transform:translate(1077.74px,84.53px)}
-59.0361%{transform:translate(1098.87px,84.53px)}
+57.8313%{transform:translate(1077.74px,105.66px)}
+58.4337%{transform:translate(1098.87px,105.66px)}
 59.6386%{transform:translate(1098.87px,63.40px)}
 63.2530%{transform:translate(972.08px,63.40px)}
 65.0602%{transform:translate(972.08px,126.79px)}
@@ -613,6 +613,7 @@ text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Arial,sans-serif}
 <use href="#cell" x="1098.87" y="63.40" fill="#26385b"/>
 <use href="#cell" x="1098.87" y="84.53" fill="#26385b"/>
 <use id="e52_4" href="#cell" x="1098.87" y="84.53" fill="#4468a6"/>
+<use href="#cell" x="1098.87" y="105.66" fill="#26385b"/>
 <g class="snake"><g class="segment" style="animation-delay:-1.4310s" transform="translate(42.26 63.40)"><rect x="-5.00" y="-5.00" width="10.00" height="10.00" rx="5" fill="#945962"/></g><g class="segment" style="animation-delay:-1.5900s" transform="translate(63.40 63.40)"><rect x="-5.55" y="-5.55" width="11.10" height="11.10" rx="5" fill="#b56762"/></g><g class="segment" style="animation-delay:-1.7490s" transform="translate(84.53 63.40)"><rect x="-6.10" y="-6.10" width="12.20" height="12.20" rx="5" fill="#d77b67"/></g><g class="segment" style="animation-delay:-1.9080s" transform="translate(105.66 63.40)"><rect x="-6.65" y="-6.65" width="13.30" height="13.30" rx="5" fill="#f48f6b"/></g><g class="segment" style="animation-delay:-2.0670s" transform="translate(126.79 63.40)"><rect x="-7.20" y="-7.20" width="14.40" height="14.40" rx="5" fill="#ffa26e"/></g><g class="segment" style="animation-delay:-2.2260s" transform="translate(147.92 63.40)"><rect x="-7.75" y="-7.75" width="15.50" height="15.50" rx="5" fill="#ffb375"/></g><g class="segment" style="animation-delay:-2.3850s" transform="translate(169.06 63.40)"><rect x="-8.30" y="-8.30" width="16.60" height="16.60" rx="5" fill="#ffca91"/></g><g class="segment" style="animation-delay:-2.5440s" transform="translate(190.19 63.40)"><rect x="-8.85" y="-8.85" width="17.70" height="17.70" rx="5" fill="#ffe3b6"/><path d="M-3 -2v1m6 -1v1" stroke="#172142" stroke-linecap="round" stroke-width="3"/></g></g>
 </g>
 </svg>
